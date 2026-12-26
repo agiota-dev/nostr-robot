@@ -1,0 +1,8 @@
+# Segredos: a nsec do robô fica aqui e nunca deve ir para o Git
+.env
+
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

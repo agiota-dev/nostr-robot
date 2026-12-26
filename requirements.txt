@@ -1,0 +1,5 @@
+# Versões fixas: a API do nostr-sdk muda entre versões (este código usa a 0.45.2)
+nostr-sdk==0.45.2
+httpx==0.29.0
+python-dotenv==1.2.5
+pytest==9.2.0
