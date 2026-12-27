@@ -77,4 +77,3 @@ não estiver no `.gitignore`.
 ```bash
 python -m pytest
 ```
-k
